@@ -1,0 +1,110 @@
+﻿@using Microsoft.Data.SqlClient
+@inject IConfiguration _conf
+@{
+    Layout = null;
+    var d = new Dictionary<string, string>();
+    using (SqlConnection conn = new SqlConnection(_conf.GetConnectionString("DefaultConnection")))
+    {
+        conn.Open();
+        SqlCommand cmd = new SqlCommand("SELECT TOP 1 * FROM SiteSettings", conn);
+        SqlDataReader dr = cmd.ExecuteReader();
+        if (dr.Read())
+        {
+            for (int i = 0; i < dr.FieldCount; i++)
+                d[dr.GetName(i)] = dr.GetValue(i).ToString();
+        }
+    }
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@d["FooterH2"] - Ana Sayfa</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="@d["LogoPath"]" alt="Logo" class="nav-logo">
+            </div>
+            <div class="nav-links">
+                <a href="/Home/Index">Ana Sayfa</a>
+                <a href="/Home/Hakkimizda">Hakkımızda</a>
+                <a href="/Home/iletisim">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="slider-container">
+        <img src="@d["SliderImagePath"]" class="slider-img">
+        <div class="slider-text">
+            <h1>@d["SliderText"]</h1>
+        </div>
+    </div>
+
+    <div class="slogan-container">
+        <h1>@d["MainSloganH1"]</h1>
+        <p>@d["MainSloganP"]</p>
+    </div>
+
+    <div class="slogan-container">
+        <h3>@d["Slogan1H3"]</h3>
+        <p>@d["Slogan1P"]</p>
+    </div>
+
+    <div class="slogan-container">
+        <h3>@d["Slogan2H3"]</h3>
+        <p>@d["Slogan2P"]</p>
+    </div>
+
+    <div class="slogan-container">
+        <h3>@d["Slogan3H3"]</h3>
+        <p>@d["Slogan3P"]</p>
+    </div>
+
+    <hr class="divider">
+
+    <div class="faq">
+        <h3>Sıkça Sorulan Sorular</h3>
+        <div class="faq-item">
+            <strong>@d["FAQ1S"]</strong>
+            <p>@d["FAQ1P"]</p>
+        </div>
+        <div class="faq-item">
+            <strong>@d["FAQ2S"]</strong>
+            <p>@d["FAQ2P"]</p>
+        </div>
+        <div class="faq-item">
+            <strong>@d["FAQ3S"]</strong>
+            <p>@d["FAQ3P"]</p>
+        </div>
+        <div class="faq-item">
+            <strong>@d["FAQ4S"]</strong>
+            <p>@d["FAQ4P"]</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h5>Hızlı Linkler</h5>
+                <ul>
+                    <li><a href="/Home/Index">Ana Sayfa</a></li>
+                    <li><a href="/Home/Hakkimizda">Hakkımızda</a></li>
+                    <li><a href="/Home/iletisim">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-box text-center">
+                <h2 class="footer-brand">@d["FooterH2"]</h2>
+                <p>@d["FooterP"]</p>
+            </div>
+            <div class="footer-box newsletter">
+                <h5>@d["NewsH5"]</h5>
+                <p>@d["NewsP"]</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

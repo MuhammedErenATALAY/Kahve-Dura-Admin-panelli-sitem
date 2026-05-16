@@ -1,0 +1,124 @@
+﻿@using System.Data
+@using Microsoft.Data.SqlClient
+@inject IConfiguration _conf
+@{
+    Layout = null;
+    var d = new Dictionary<string, string>();
+    using (SqlConnection conn = new SqlConnection(_conf.GetConnectionString("DefaultConnection")))
+    {
+        conn.Open();
+        SqlCommand cmd = new SqlCommand("SELECT TOP 1 * FROM ContactSettings", conn);
+        SqlDataReader dr = cmd.ExecuteReader();
+        if (dr.Read()) { for (int i = 0; i < dr.FieldCount; i++) d[dr.GetName(i)] = dr.GetValue(i).ToString(); }
+    }
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>İletişim - @d["FooterH2"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <style>
+        
+        nav {
+            position: relative;
+            z-index: 100;
+        }
+        .contact-header {
+            margin-top: 0; 
+            padding-top: 80px; 
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .contact-form { flex: 1; }
+        .contact-info { flex: 1; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="@d["LogoPath"]" alt="@d["LogoAlt"]" class="nav-logo">
+            </div>
+            <div class="nav-links">
+                <a href="/Home/Index">Ana Sayfa</a>
+                <a href="/Home/Hakkimizda">Hakkımızda</a>
+                <a href="/Home/Iletisim">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="contact-header">
+        <h1>@d["HeaderH1"]</h1>
+        <p>@d["HeaderP"]</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-form">
+            <h2>@d["FormH2"]</h2>
+            <form>
+                <div class="form-group">
+                    <label>@d["Label1"]</label>
+                    <input type="text" placeholder="@d["Placeholder1"]">
+                </div>
+                <div class="form-group">
+                    <label>@d["Label2"]</label>
+                    <input type="email" placeholder="@d["Placeholder2"]">
+                </div>
+                <div class="form-group">
+                    <label>@d["Label3"]</label>
+                    <input type="text" placeholder="@d["Placeholder3"]">
+                </div>
+                <div class="form-group">
+                    <label>@d["Label4"]</label>
+                    <textarea rows="5" placeholder="@d["Placeholder4"]"></textarea>
+                </div>
+                <button type="submit" class="contact-btn">@d["ButtonText"]</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>@d["InfoH2"]</h2>
+            @for (int i = 1; i <= 4; i++) {
+                <div class="info-item">
+                    <strong>@d["Strong" + i]</strong>
+                    <p>@d["InfoP" + i]</p>
+                </div>
+            }
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h5>Hızlı Linkler</h5>
+                <ul>
+                    <li><a href="/Home/Index">Ana Sayfa</a></li>
+                    <li><a href="/Home/Hakkimizda">Hakkımızda</a></li>
+                    <li><a href="/Home/iletisim">İletişim</a></li>
+                </ul>
+            </div>
+        <div class="footer-container">
+            <div class="footer-box text-center">
+                <h2 class="footer-brand">@d["FooterH2"]</h2>
+                <p>@d["FooterP"]</p>
+            </div>
+            <div class="footer-box newsletter">
+                <h5>@d["NewsH5"]</h5>
+                <p>@d["NewsP"]</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

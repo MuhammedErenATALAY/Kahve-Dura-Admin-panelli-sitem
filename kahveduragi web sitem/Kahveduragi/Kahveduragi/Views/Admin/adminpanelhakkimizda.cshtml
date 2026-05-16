@@ -1,0 +1,304 @@
+﻿@using System.Data
+@model DataRow
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>Admin - Hakkımızda</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+            :root {
+                --kahve-koyu: #2c1b0e;
+                --kahve-orta: #4b3832;
+                --kirmizi: #dc3545;
+                --basari: #28a745;
+            }
+
+            body {
+                background-color: #f4f7f6;
+                font-family: 'Segoe UI', Tahoma, sans-serif;
+            }
+
+            .navbar-custom {
+                background-color: var(--kahve-koyu) !important;
+                padding: 15px 0;
+                min-height: 70px;
+            }
+
+            .navbar-brand {
+                color: #fff !important;
+                font-weight: bold;
+                display: flex;
+                align-items: center;
+            }
+
+                .navbar-brand img {
+                    height: 35px;
+                    margin-right: 12px;
+                }
+
+            .nav-link {
+                color: rgba(255,255,255,0.7) !important;
+                margin: 0 15px;
+                transition: 0.3s;
+            }
+
+                .nav-link.active {
+                    color: #fff !important;
+                    font-weight: bold;
+                }
+
+            .btn-cikis {
+                border: 1px solid var(--kirmizi) !important;
+                color: var(--kirmizi) !important;
+                padding: 5px 15px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 14px;
+            }
+
+            .admin-upload-wrapper {
+                display: flex;
+                align-items: center;
+                background: #fff;
+                border: 2px solid #dee2e6;
+                border-radius: 12px;
+                margin-bottom: 20px;
+                height: 90px;
+                overflow: hidden;
+            }
+
+            .box-img {
+                width: 140px;
+                height: 100%;
+                background: #fafafa;
+                border-right: 2px solid #dee2e6;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+                .box-img img {
+                    max-width: 100%;
+                    max-height: 100%;
+                    padding: 5px;
+                    object-fit: contain;
+                }
+
+            .box-path {
+                flex-grow: 1;
+                padding: 0 20px;
+                font-family: 'Consolas', monospace;
+                font-size: 13px;
+                color: #777;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .box-btn {
+                width: 160px;
+                height: 100%;
+                border-left: 2px solid #dee2e6;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: #fdfdfd;
+            }
+
+            .file-label {
+                background: var(--kahve-koyu);
+                color: white;
+                padding: 8px 16px;
+                border-radius: 6px;
+                cursor: pointer;
+                font-size: 12px;
+                font-weight: bold;
+                margin-bottom: 0;
+                transition: 0.2s;
+            }
+
+                .file-label:hover {
+                    background: #000;
+                }
+
+            .card {
+                border: none;
+                border-radius: 15px;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+                margin-bottom: 25px;
+            }
+
+            .card-header {
+                background: var(--kahve-orta);
+                color: white;
+                font-weight: bold;
+                padding: 12px 25px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-radius: 15px 15px 0 0 !important;
+            }
+
+            .btn-save {
+                background: var(--basari);
+                color: white;
+                border: none;
+                padding: 6px 20px;
+                border-radius: 6px;
+                font-weight: bold;
+                font-size: 13px;
+            }
+
+            input[type="file"] {
+                display: none;
+            }
+
+            .form-label {
+                color: #555;
+                letter-spacing: 0.5px;
+            }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="@Model["LogoPath"]" alt="Logo" id="navLogoPre">
+                Kahve Durağı | Admin
+            </a>
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="/Admin/adminpanelanasayfa">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/Admin/adminpanelhakkimizda">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Admin/adminpaneliletisim">İletişim</a></li>
+                </ul>
+            </div>
+            <a href="/Admin/adminpanelgiris" class="btn-cikis">Çıkış Yap</a>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold m-0">Hakkımızda</h2>
+        </div>
+
+        <form method="post" action="/Admin/UpdateAboutSection" enctype="multipart/form-data">
+            <input type="hidden" name="CurrentLogoPath" value="@Model["LogoPath"]" />
+            <input type="hidden" name="CurrentSliderPath" value="@Model["Slider1Path"]" />
+            <input type="hidden" name="CurrentAboutImgPath" value="@Model["AboutImgPath"]" />
+
+            <div class="card">
+                <div class="card-header">
+                    <span>Sayfa Görselleri</span>
+                    <button type="submit" class="btn-save shadow-sm">Kaydet</button>
+                </div>
+                <div class="card-body p-4">
+
+                    <label class="fw-bold small mb-2 text-uppercase">Logo</label>
+                    <div class="admin-upload-wrapper">
+                        <div class="box-img"><img src="@Model["LogoPath"]" id="logoPre"></div>
+                        <div class="box-path" id="logoTxt">@Model["LogoPath"]</div>
+                        <div class="box-btn">
+                            <label class="file-label">
+                                <input type="file" name="LogoFile" onchange="prev(this, 'logoPre', 'logoTxt')">
+                                Dosya Seç
+                            </label>
+                        </div>
+                    </div>
+
+                    <label class="fw-bold small mb-2 text-uppercase">Slider Görsel</label>
+                    <div class="admin-upload-wrapper">
+                        <div class="box-img"><img src="@Model["Slider1Path"]" id="slidePre"></div>
+                        <div class="box-path" id="slideTxt">@Model["Slider1Path"]</div>
+                        <div class="box-btn">
+                            <label class="file-label">
+                                <input type="file" name="SliderFile" onchange="prev(this, 'slidePre', 'slideTxt')">
+                                Dosya Seç
+                            </label>
+                        </div>
+                    </div>
+
+                    <label class="fw-bold small mb-2 text-uppercase">Yan Görsel (3. Resim)</label>
+                    <div class="admin-upload-wrapper">
+                        <div class="box-img"><img src="@Model["AboutImgPath"]" id="aboutPre"></div>
+                        <div class="box-path" id="aboutTxt">@Model["AboutImgPath"]</div>
+                        <div class="box-btn">
+                            <label class="file-label">
+                                <input type="file" name="AboutImgFile" onchange="prev(this, 'aboutPre', 'aboutTxt')">
+                                Dosya Seç
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span>Metin Alanları</span>
+                </div>
+                <div class="card-body p-4">
+                    <div class="mb-4">
+                        <label class="form-label fw-bold small text-uppercase">Ana Başlık (H2)</label>
+                        <input type="text" name="AboutH2" class="form-control form-control-lg" value="@Model["AboutH2"]">
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold small text-uppercase">Paragraf 1</label>
+                            <textarea name="AboutP1" class="form-control" rows="6">@Model["AboutP1"]</textarea>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold small text-uppercase">Paragraf 2</label>
+                            <textarea name="AboutP2" class="form-control" rows="6">@Model["AboutP2"]</textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span>Footer Bilgileri</span>
+                </div>
+                <div class="card-body p-4">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 border-end">
+                            <label class="fw-bold small text-muted text-uppercase mb-2">Footer Başlık</label>
+                            <input type="text" name="FooterH2" class="form-control mb-2 fw-bold" value="@Model["FooterH2"]">
+                            <textarea name="FooterP" class="form-control" rows="3">@Model["FooterP"]</textarea>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="fw-bold small text-muted text-uppercase mb-2">Bülten Başlık</label>
+                            <input type="text" name="NewsH5" class="form-control mb-2 fw-bold" value="@Model["NewsH5"]">
+                            <textarea name="NewsP" class="form-control" rows="3">@Model["NewsP"]</textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script>
+            function prev(input, imgId, textId) {
+                if (input.files && input.files[0]) {
+                    var reader = new FileReader();
+                    reader.onload = function (e) {
+                        document.getElementById(imgId).src = e.target.result;
+                        document.getElementById(textId).innerText = "/resimler/" + input.files[0].name;
+                        document.getElementById(textId).style.color = "#28a745";
+                        document.getElementById(textId).style.fontWeight = "bold";
+                        if (imgId === 'logoPre') {
+                            var navLogo = document.getElementById('navLogoPre');
+                            if (navLogo) navLogo.src = e.target.result;
+                        }
+                    }
+                    reader.readAsDataURL(input.files[0]);
+                }
+            }
+    </script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\admin\\adminpaneliletisim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\admin\\adminpaneliletisim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\admin\\adminpanelhakkimizda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\admin\\adminpanelhakkimizda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\admin\\adminpanelgiris.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\admin\\adminpanelgiris.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\admin\\adminpanelanasayfa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\admin\\adminpanelanasayfa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\home\\iletisim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\home\\iletisim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|c:\\users\\erenn\\desktop\\kahveduragi web sitem(admin panelli)\\kahveduragi\\kahveduragi\\views\\home\\hakkimizda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{19317912-AC4B-45A3-1276-85453B678B5B}|WebApplication1.csproj|solutionrelative:views\\home\\hakkimizda.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:43:36.73Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "adminpaneliletisim.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpaneliletisim.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\adminpaneliletisim.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpaneliletisim.cshtml",
+              "RelativeToolTip": "Views\\Admin\\adminpaneliletisim.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:47.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "adminpanelhakkimizda.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelhakkimizda.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\adminpanelhakkimizda.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelhakkimizda.cshtml",
+              "RelativeToolTip": "Views\\Admin\\adminpanelhakkimizda.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:46.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "adminpanelgiris.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelgiris.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\adminpanelgiris.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelgiris.cshtml",
+              "RelativeToolTip": "Views\\Admin\\adminpanelgiris.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:46.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "adminpanelanasayfa.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelanasayfa.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\adminpanelanasayfa.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Admin\\adminpanelanasayfa.cshtml",
+              "RelativeToolTip": "Views\\Admin\\adminpanelanasayfa.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:45.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:42.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "iletisim.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\iletisim.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\iletisim.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\iletisim.cshtml",
+              "RelativeToolTip": "Views\\Home\\iletisim.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:42.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Hakkimizda.cshtml",
+              "DocumentMoniker": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Hakkimizda.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Hakkimizda.cshtml",
+              "ToolTip": "C:\\Users\\Erenn\\Desktop\\kahveduragi web sitem(admin panelli)\\Kahveduragi\\Kahveduragi\\Views\\Home\\Hakkimizda.cshtml",
+              "RelativeToolTip": "Views\\Home\\Hakkimizda.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T19:44:40.169Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

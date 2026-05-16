@@ -1,0 +1,75 @@
+﻿@using System.Data
+@using Microsoft.Data.SqlClient
+@inject IConfiguration _conf
+@{
+    Layout = null;
+    var d = new Dictionary<string, string>();
+    using (SqlConnection conn = new SqlConnection(_conf.GetConnectionString("DefaultConnection")))
+    {
+        conn.Open();
+        SqlCommand cmd = new SqlCommand("SELECT TOP 1 * FROM AboutSettings", conn);
+        SqlDataReader dr = cmd.ExecuteReader();
+        if (dr.Read()) { for (int i = 0; i < dr.FieldCount; i++) d[dr.GetName(i)] = dr.GetValue(i).ToString(); }
+    }
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>Hakkımızda - @d["FooterH2"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo-area"><img src="@d["LogoPath"]" class="nav-logo"></div>
+            <div class="nav-links">
+                <a href="/Home/Index">Ana Sayfa</a>
+                <a href="/Home/Hakkimizda">Hakkımızda</a>
+                <a href="/Home/Iletisim">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="slider-container">
+        <img src="@d["Slider1Path"]" class="slider-img">
+        <div class="slider-text">
+            <h1>@d["SliderTextH1"]</h1>
+            <p>@d["SliderTextP"]</p>
+        </div>
+    </div>
+
+    <div class="about-content">
+        <div class="about-text">
+            <h2>@d["AboutH2"]</h2>
+            <p>@d["AboutP1"]</p>
+            <p>@d["AboutP2"]</p>
+        </div>
+        <div class="about-image">
+            <img src="@d["AboutImgPath"]" class="side-img">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h5>Hızlı Linkler</h5>
+                <ul>
+                    <li><a href="/Home/Index">Ana Sayfa</a></li>
+                    <li><a href="/Home/Hakkimizda">Hakkımızda</a></li>
+                    <li><a href="/Home/iletisim">İletişim</a></li>
+                </ul>
+            </div>
+        <div class="footer-container">
+            <div class="footer-box text-center">
+                <h2 class="footer-brand">@d["FooterH2"]</h2>
+                <p>@d["FooterP"]</p>
+            </div>
+            <div class="footer-box">
+                <h5>@d["NewsH5"]</h5>
+                <p>@d["NewsP"]</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
